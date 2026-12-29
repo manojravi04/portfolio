@@ -221,22 +221,10 @@ nav a:hover {
 }
 
 .portrait {
-  display: grid;
-  place-content: center;
-  justify-items: center;
   width: min(100%, 22rem);
-  aspect-ratio: 4 / 5;
+  height: auto;
   border-radius: var(--radius);
   background: var(--surface);
-  color: var(--text-muted);
-}
-
-.portrait span {
-  color: var(--accent);
-  font-size: 5rem;
-  font-weight: 300;
-  line-height: 1.2;
-  letter-spacing: -0.05em;
 }
 
 /* Experience */
@@ -357,9 +345,9 @@ a:hover > .arrow {
 }
 
 .screenshot {
-  display: grid;
-  place-items: center;
   align-self: start;
+  width: 100%;
+  height: auto;
   aspect-ratio: 16 / 10;
   border: 1px solid var(--divider);
   border-radius: var(--space-2);

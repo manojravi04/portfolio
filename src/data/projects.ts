@@ -7,6 +7,8 @@ export type Project = {
   technologies: string[];
   githubUrl: string;
   secondaryLink?: { label: string; url: string };
+  /** A 1280 x 800 file in public/projects */
+  image: { file: string; alt: string };
 };
 
 export const projects: Project[] = [
@@ -29,6 +31,10 @@ export const projects: Project[] = [
       label: "Live test report",
       url: "https://manojravi04.github.io/ShopCheck-QA-Framework/",
     },
+    image: {
+      file: "shopcheckqa.webp",
+      alt: "Test report dashboard showing 31 tests passed and none failed",
+    },
   },
   {
     name: "DeployWatch",
@@ -47,12 +53,16 @@ export const projects: Project[] = [
     ],
     technologies: ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "React", "TypeScript", "Docker"],
     githubUrl: "https://github.com/manojravi04/deploywatch",
+    image: {
+      file: "deploywatch.webp",
+      alt: "Monitor page with availability, a response time chart with shaded outages, and resolved incidents",
+    },
   },
   {
     name: "CSA Collision Avoidance Detection System",
     category: "Canadian Space Agency-sponsored team capstone",
     summary:
-      "Web-based decision-support prototype that helps satellite operators interpret conjunction data messages (CDMs) and see how collision risk changes.",
+      "Web-based decision-support prototype that helps satellite operators interpret conjunction data messages (CDMs) and see how collision risk changes. It uses non-sensitive demonstration data.",
     contribution:
       "I built the event data layer: grouping CDMs into encounters, comparing revisions, and saving events in the browser. I also added satellite subscription filtering, with tests for each part.",
     highlights: [
@@ -61,6 +71,10 @@ export const projects: Project[] = [
     technologies: ["Next.js", "React", "TypeScript", "Vitest", "IndexedDB"],
     githubUrl: "https://github.com/eszain/project12_code",
     secondaryLink: { label: "Live demo", url: "https://project12-code.vercel.app/" },
+    image: {
+      file: "csa.webp",
+      alt: "Dashboard for a synthetic test satellite, with collision probability and miss distance over time beside a risk analysis",
+    },
   },
   {
     name: "Smart Laundromat",
@@ -71,6 +85,10 @@ export const projects: Project[] = [
       "I built the customer notification API, with database rules that limit customers to their own notifications, and the worker that starts and finishes simulated machine cycles.",
     technologies: ["Next.js", "React", "TypeScript", "Python", "FastAPI", "Supabase", "PostgreSQL"],
     githubUrl: "https://github.com/Ammar9faisal/smart-laundromat",
+    image: {
+      file: "smart-laundromat.webp",
+      alt: "Machine list with a time slot search and each washer or dryer's status, capacity and price",
+    },
   },
   {
     name: "BookAtlas",
@@ -84,5 +102,9 @@ export const projects: Project[] = [
     ],
     technologies: ["React", "Tailwind CSS", "Python", "FastAPI", "PostgreSQL", "Supabase", "Vitest"],
     githubUrl: "https://github.com/OwenHZhu/EECS4314-Project",
+    image: {
+      file: "bookatlas.webp",
+      alt: "Book details window for The Great Gatsby with a description, an add to library button and star rating",
+    },
   },
 ];

@@ -32,7 +32,14 @@ export default function ProjectIndex() {
           </div>
 
           <div className="details">
-            <div className="screenshot">Screenshot to be added</div>
+            <img
+              className="screenshot"
+              src={`${import.meta.env.BASE_URL}projects/${project.image.file}`}
+              alt={project.image.alt}
+              width={1280}
+              height={800}
+              loading="lazy"
+            />
             <div>
               <p className="details-title" aria-hidden="true">
                 {project.name}

@@ -13,6 +13,7 @@ test("the first project is previewed on load", async ({ page }) => {
 
 test("hovering previews a project, keeps it, and never navigates or resizes", async ({ page }) => {
   await page.goto("/");
+  await page.evaluate(() => document.fonts.ready); // text re-wraps when the font arrives
   const height = await page.locator(".index").evaluate((el) => el.clientHeight);
   for (const project of projects) {
     await title(page, project.name).hover();
@@ -44,6 +45,16 @@ test("project titles open their GitHub repository", async ({ page }) => {
     await page.goto("/");
     await title(page, project.name).click();
     await expect(page).toHaveURL(project.githubUrl);
+  }
+});
+
+test("every image loads", async ({ page }) => {
+  await page.goto("/");
+  await page.locator("#projects").scrollIntoViewIfNeeded();
+  const images = page.locator("img");
+  await expect(images).toHaveCount(projects.length + 1);
+  for (const image of await images.all()) {
+    await expect.poll(() => image.evaluate((el: HTMLImageElement) => el.naturalWidth)).toBeGreaterThan(0);
   }
 });
 

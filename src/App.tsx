@@ -49,10 +49,13 @@ export default function App() {
               </a>
             </div>
           </div>
-          <div className="portrait">
-            <span aria-hidden="true">MR</span>
-            <small>Portrait to be added</small>
-          </div>
+          <img
+            className="portrait"
+            src={`${import.meta.env.BASE_URL}portrait.webp`}
+            alt="Portrait of Manoj Ravichandran"
+            width={368}
+            height={460}
+          />
         </section>
 
         <section id="experience" aria-labelledby="experience-title">

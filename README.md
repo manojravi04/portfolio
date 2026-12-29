@@ -2,7 +2,7 @@
 
 Personal portfolio of Manoj Ravichandran: a single static page built with React, TypeScript, Vite and plain CSS.
 
-**Status:** in development. Images are placeholders and the resume is a draft.
+**Status:** in development. The resume is a draft.
 
 ## Develop
 
