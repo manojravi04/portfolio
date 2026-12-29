@@ -224,7 +224,7 @@ nav a:hover {
   width: min(100%, 22rem);
   height: auto;
   border-radius: var(--radius);
-  background: var(--surface);
+  background: radial-gradient(circle at 50% 40%, #3d352f, var(--surface) 75%);
 }
 
 /* Experience */
