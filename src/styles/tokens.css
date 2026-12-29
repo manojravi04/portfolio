@@ -1,0 +1,25 @@
+:root {
+  --bg: #191817;
+  --surface: #24211f;
+  --selected: #302a26;
+  --text: #f4efe6;
+  --text-secondary: #c2b8ac;
+  --text-muted: #a39a8e;
+  --accent: #d99a76;
+  --divider: #443c35;
+  --focus: #ffd0a4;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+
+  --font: "Manrope Variable", system-ui, sans-serif;
+  --radius: 0.75rem;
+  --transition: 200ms ease;
+}
