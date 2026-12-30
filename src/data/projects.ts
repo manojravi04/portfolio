@@ -85,6 +85,10 @@ export const projects: Project[] = [
       "I built the customer notification API, with database rules that limit customers to their own notifications, and the worker that starts and finishes simulated machine cycles.",
     technologies: ["Next.js", "React", "TypeScript", "Python", "FastAPI", "Supabase", "PostgreSQL"],
     githubUrl: "https://github.com/Ammar9faisal/smart-laundromat",
+    secondaryLink: {
+      label: "Live demo (slow to start)",
+      url: "https://smart-laundromat-web.onrender.com/",
+    },
     image: {
       file: "smart-laundromat.webp",
       alt: "Machine list with a time slot search and each washer or dryer's status, capacity and price",
