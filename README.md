@@ -2,7 +2,7 @@
 
 Personal portfolio of Manoj Ravichandran: a single static page built with React, TypeScript, Vite and plain CSS.
 
-**Status:** ready for review, not yet published.
+**Live site:** <https://manojravi04.github.io/portfolio/>
 
 ## Develop
 
@@ -26,9 +26,9 @@ The tests use your installed Chrome. Install the other two once with `npx playwr
 
 ## Deploy
 
-Every push and pull request runs the checks in `.github/workflows/site.yml`. When the repository is public, pushes to `main` that pass are also published to GitHub Pages at <https://manojravi04.github.io/portfolio/>.
+Every push and pull request runs the checks in `.github/workflows/site.yml`. Pushes to `main` that pass are also published to GitHub Pages at <https://manojravi04.github.io/portfolio/>.
 
-One-time setup: make the repository public, then under Settings > Pages set the source to **GitHub Actions** and rerun the workflow.
+To set this up in a fork: under Settings > Pages, set the source to **GitHub Actions**, then rerun the workflow.
 
 If the address changes, update the `og:` links in `index.html`.
 

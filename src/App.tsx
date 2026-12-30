@@ -31,8 +31,11 @@ export default function App() {
             <p className="eyebrow">Software Engineering Student, York University</p>
             <h1>Manoj Ravichandran</h1>
             <p className="lead">
-              I'm a fourth-year student who builds web applications, backend systems, and automated
-              testing tools, with an interest in making software reliable and easy to use.
+              I'm a Software Engineering student at York University with interests in full-stack
+              development, backend systems, and software quality. I enjoy turning ideas into
+              practical applications and solving technical challenges to make software more reliable
+              and intuitive. I'm always looking to learn, explore new technologies, and collaborate
+              with people who share a passion for building useful software.
             </p>
             <div className="actions">
               <a className="button" href="#projects">
